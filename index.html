@@ -193,43 +193,143 @@ html{-webkit-text-size-adjust:100%}
     <h2>My <span class="g">tech stack</span></h2>
     <p class="sub">One developer across the whole stack: data, API and interface.</p>
     <div class="bento">
-      <div class="bk bl s2 rv"><div class="ico">&lt;/&gt;</div><h3>Frontend</h3><p>Responsive, component-based interfaces.</p><div class="chips"><span>HTML5</span><span>CSS3</span><span>React.js</span><span>JavaScript</span><span>TypeScript</span></div></div>
-      <div class="bk bv s2 rv"><div class="ico">{ }</div><h3>Backend</h3><p>Secure, well-structured REST APIs.</p><div class="chips"><span>Node.js</span><span>Express</span><span>REST API</span><span>Python</span></div></div>
-      <div class="bk bc s2 rv"><div class="ico">SQL</div><h3>Database</h3><p>Relational models and queries.</p><div class="chips"><span>SQL</span><span>DBMS</span><span>Schema design</span></div></div>
+      <div class="bk bl s2 rv">
+  <div class="ico">&lt;/&gt;</div>
+  <h3>Frontend</h3>
+  <p>Responsive, component-based interfaces.</p>
+  <div class="chips">
+    <span>HTML5</span>
+    <span>CSS3</span>
+    <span>React.js</span>
+    <span>JavaScript</span>
+    <span>TypeScript</span>
+    <span>React Hooks</span>
+    <span>React Router</span>
+  </div>
+</div>
+
+<div class="bk bv s2 rv">
+  <div class="ico">{ }</div>
+  <h3>Backend</h3>
+  <p>Secure, well-structured REST APIs.</p>
+  <div class="chips">
+    <span>Node.js</span>
+    <span>Express.js</span>
+    <span>REST APIs</span>
+    <span>Python</span>
+    <span>bcrypt</span>
+    <span>Session Authentication</span>
+    <span>Brevo</span>
+  </div>
+</div>
+
+<div class="bk bc s2 rv">
+  <div class="ico">SQL</div>
+  <h3>Database</h3>
+  <p>Relational models and queries.</p>
+  <div class="chips">
+    <span>SQL</span>
+    <span>PostgreSQL</span>
+    <span>DBMS</span>
+    <span>Schema design</span>
+    <span>SQL Joins</span>
+  </div>
+</div>
       <div class="bk bp s3 rv"><div class="ico">λ</div><h3>Computer science core</h3><p>The fundamentals behind clean, fast code. I practice daily on <a href="https://leetcode.com/u/Ponnarasu_vk/" target="_blank" rel="noopener" style="border-bottom:1px solid #ec4899">LeetCode</a>.</p><div class="chips"><span>OOP</span><span>Data structures</span><span>Algorithms</span><span>Problem solving</span></div></div>
-      <div class="bk bg s3 rv"><div class="ico">git</div><h3>Tools and workflow</h3><p>Version control and the editors I build with.</p><div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>PyCharm</span><span>Cursor</span><span>Eclipse</span></div></div>
-    </div>
+      <div class="bk bg s3 rv">
+  <div class="ico">git</div>
+  <h3>Tools and workflow</h3>
+  <p>Version control, development tools and deployment platforms.</p>
+  <div class="chips">
+    <span>Git</span>
+    <span>GitHub</span>
+    <span>VS Code</span>
+    <span>PyCharm</span>
+    <span>Cursor</span>
+    <span>Eclipse</span>
+    <span>Vercel</span>
+    <span>Render</span>
+    <span>Neon</span>
+  </div>
+</div>
   </section>
 
 
   <section id="projects">
-    <h2>Featured <span class="g">projects</span></h2>
-    <p class="sub">Two full-stack applications, each with a React frontend, a Django REST API and a SQL database.</p>
-    <div class="bento">
-      <article class="bk bv s3 rv">
-        <h3 class="big">Placement Portal</h3>
-        <div class="flow"><span>React.js</span><em>→</em><span>Django REST</span><em>→</em><span>SQL</span></div>
-        <ul>
-          <li>Students register, browse job openings and apply online.</li>
-          <li>Admins post jobs and review every applicant.</li>
-          <li>Token-based authentication and a relational schema for students, companies, jobs and applications.</li>
-        </ul>
-        <div class="chips"><span>Django</span><span>DRF</span><span>React.js</span><span>SQL</span></div>
-        <a class="btn" href="https://placement-portalpage.netlify.app/" target="_blank" rel="noopener" style="margin-top:1.2rem">View project ↗</a>
-      </article>
-      <article class="bk bl s3 rv">
-        <h3 class="big">Expense Tracker</h3>
-        <div class="flow"><span>React.js</span><em>→</em><span>Django REST</span><em>→</em><span>SQL</span></div>
-        <ul>
-          <li>Record income and expenses and set monthly budgets.</li>
-          <li>See category-wise summaries with search and filters.</li>
-          <li>Secure login, full CRUD and a documented README on GitHub.</li>
-        </ul>
-        <div class="chips"><span>Python</span><span>Django</span><span>React.js</span><span>SQL</span></div>
-        <a class="btn" href="https://expense-trackerssss.netlify.app/" target="_blank" rel="noopener" style="margin-top:1.2rem">View project ↗</a>
-      </article>
-    </div>
-  </section>
+  <h2>Featured <span class="g">project</span></h2>
+  <p class="sub">
+    A full-stack application built using the PERN stack.
+  </p>
+
+  <div class="bento">
+    <article class="bk bv s6 rv">
+      <h3 class="big">CodeTrail</h3>
+
+      <p>Interactive DSA Roadmap &amp; Progress Tracking Platform</p>
+
+      <div class="flow">
+        <span>React.js</span>
+        <em>→</em>
+        <span>Node.js + Express.js</span>
+        <em>→</em>
+        <span>PostgreSQL</span>
+      </div>
+
+      <ul>
+        <li>
+          Interactive DSA roadmap featuring 250 problems across
+          18 topics with progress tracking, revision notes,
+          search and filtering.
+        </li>
+        <li>
+          Personalized dashboards with XP, badges, streaks
+          and leaderboards to encourage consistent learning.
+        </li>
+        <li>
+          RESTful APIs supporting CRUD operations for users,
+          problems, progress and profiles.
+        </li>
+        <li>
+          Secure session-based authentication, bcrypt password
+          hashing and email-based password recovery using Brevo.
+        </li>
+        <li>
+          PostgreSQL database with 15 relational tables,
+          SQL joins and parameterized queries.
+        </li>
+        <li>
+          Verified through 58 automated tests and 20 manual
+          production checks.
+        </li>
+        <li>
+          Deployed using Vercel, Render and Neon PostgreSQL.
+        </li>
+      </ul>
+
+      <div class="chips">
+        <span>React.js</span>
+        <span>Node.js</span>
+        <span>Express.js</span>
+        <span>PostgreSQL</span>
+        <span>JavaScript</span>
+        <span>SQL</span>
+        <span>CSS</span>
+        <span>REST APIs</span>
+        <span>bcrypt</span>
+        <span>Git</span>
+        <span>GitHub</span>
+      </div>
+
+      <a class="btn"
+         href="https://codetrail-two.vercel.app/"
+         target="_blank"
+         rel="noopener"
+         style="margin-top:1.2rem">
+        View project ↗
+      </a>
+    </article>
+  </div>
+</section>
 
   <section id="journey">
     <h2>Education and <span class="g">leadership</span></h2>
