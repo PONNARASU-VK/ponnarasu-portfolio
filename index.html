@@ -94,6 +94,15 @@ pre code span.l{display:block;opacity:0;animation:ln .5s ease forwards;animation
 .num{font:800 .9rem var(--mono);color:rgb(var(--a));margin-bottom:.6rem;display:block}
 
 /* projects */
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.4rem}
+.work article{display:flex;flex-direction:column;padding:1.5rem}
+.work h3{font-size:1.4rem}
+.work p{flex:1;font-size:1rem;line-height:1.6}
+.work .chips span{font-size:.79rem;padding:.3rem .6rem}
+.work a{align-self:flex-start;margin-top:1rem;color:rgb(var(--a));font-weight:700;font-size:.92rem}
+.work a:hover{text-decoration:underline}
+@media(max-width:820px){.work{grid-template-columns:1fr}}
+
 .flow{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 1.2rem;font:500 .78rem var(--mono)}
 .flow span{padding:.3rem .7rem;border-radius:8px;background:rgba(var(--a),.18);border:1px solid rgba(var(--a),.4)}
 .flow em{color:var(--mut);font-style:normal}
@@ -151,6 +160,15 @@ html{-webkit-text-size-adjust:100%}
 @media (max-width:600px){.cform .row{grid-template-columns:1fr}.cform .btn{justify-self:stretch;justify-content:center}}
 @media (max-width:480px){nav{overflow-x:auto;scrollbar-width:none;justify-content:flex-start}nav::-webkit-scrollbar{display:none}.btns .btn{flex:1 1 100%;justify-content:center}.bk{padding:1.3rem}.win pre{font-size:.74rem;min-height:13rem}.hero{padding-top:5.5rem}}
 @media (prefers-reduced-motion:reduce){.cglow,.stars{display:none}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1}pre code span.l{opacity:1}}
+
+.hero h1{font-size:min(6.5vw,4.55rem)}
+.hello{display:flex;align-items:center;gap:.55em;font-size:.64em;margin-bottom:.28em;animation:greet .7s ease-out both}
+@keyframes greet{from{opacity:0;transform:translateY(12px)}}
+@media(max-width:900px){
+.hero h1{font-size:min(12vw,4.5rem)}
+.bgfx .orb{display:none}
+.bgfx{background:radial-gradient(ellipse 64% 38% at 0% 12%,#21437e,transparent),radial-gradient(ellipse 55% 40% at 108% 57%,#402975,transparent),radial-gradient(ellipse 58% 25% at 44% 104%,#34142b,transparent),var(--bg)}
+}
 </style>
 </head>
 <body>
@@ -165,7 +183,7 @@ html{-webkit-text-size-adjust:100%}
   <section class="hero" id="home">
     <div>
       <span class="pill"><i class="dot"></i>Open to full-stack developer roles</span>
-      <h1>Hi, I’m <span class="g">Ponnarasu V</span></h1>
+      <h1><span class="hello">Hello, I’m</span> <span class="g">Ponnarasu V</span></h1>
       <div class="type" id="type" aria-live="off"></div>
       <p class="lede">I design the database, build the Node.js and Express API and ship the React interface on top of it. I’m a Master of Computer Applications student in Chennai who loves clean code and problem solving.</p>
       <div class="btns">
@@ -179,158 +197,50 @@ html{-webkit-text-size-adjust:100%}
     </div>
     <div class="win" aria-label="Sample code">
       <div class="bar"><i></i><i></i><i></i>
-        <div class="tabs"><button class="on" data-t="0">love.py</button><button data-t="1">love.js</button></div>
+        <div class="tabs"><button class="on" data-t="0">vibe.js</button><button data-t="1">vibe.ts</button></div>
       </div>
-      <pre id="p0"><code><span class="l" style="--n:0"><span class="k">while</span> <span class="k">True</span>:</span><span class="l" style="--n:1">    <span class="f">learn</span>()</span><span class="l" style="--n:2">    <span class="f">code</span>()</span><span class="l" style="--n:3">    <span class="f">build</span>()</span><span class="l" style="--n:4">    <span class="f">improve</span>()</span></code></pre>
-      <pre id="p1" hidden><code><span class="l" style="--n:0"><span class="k">const</span> developer = {</span><span class="l" style="--n:1">    passion: <span class="s">"Coding"</span>,</span><span class="l" style="--n:2">    mindset: <span class="s">"Never stop learning"</span>,</span><span class="l" style="--n:3">    goal: <span class="s">"Build something meaningful"</span></span><span class="l" style="--n:4">};</span><span class="l" style="--n:5"> </span><span class="l" style="--n:6">console.<span class="f">log</span>(<span class="s">"Code. Create. Innovate."</span>);</span></code></pre>
+      <pre id="p0"><code><span class="l" style="--n:0"><span class="k">const</span> routine = [</span><span class="l" style="--n:1">  <span class="s">"Learn", "Code", "Build",</span></span><span class="l" style="--n:2">  <span class="s">"Improve"</span></span><span class="l" style="--n:3">];</span><span class="l" style="--n:4"></span><span class="l" style="--n:5">routine.<span class="f">forEach</span>(step =&gt; {</span><span class="l" style="--n:6">  console.<span class="f">log</span>(step);</span><span class="l" style="--n:7">});</span></code></pre><pre id="p1" hidden><code><span class="l" style="--n:0"><span class="k">const</span> routine: <span class="f">string</span>[] = [</span><span class="l" style="--n:1">  <span class="s">"Learn", "Code", "Build",</span></span><span class="l" style="--n:2">  <span class="s">"Improve"</span></span><span class="l" style="--n:3">];</span><span class="l" style="--n:4"></span><span class="l" style="--n:5">routine.<span class="f">forEach</span>((step: <span class="f">string</span>) =&gt; {</span><span class="l" style="--n:6">  console.<span class="f">log</span>(step);</span><span class="l" style="--n:7">});</span></code></pre>
     </div>
   </section>
 
 
-  <div class="marq" aria-hidden="true"><div><span>Node.js</span><span>Express</span><span>React.js</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>Git</span><span>HTML5</span><span>CSS3</span><span>Python</span><span>Node.js</span><span>Express</span><span>React.js</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>Git</span><span>HTML5</span><span>CSS3</span><span>Python</span></div></div>
+  <div class="marq" aria-hidden="true"><div><span>Node.js</span><span>Express</span><span>React.js</span><span>JavaScript</span><span>TypeScript</span><span>PostgreSQL</span><span>Socket.IO</span><span>SQL</span><span>Git</span><span>HTML5</span><span>CSS3</span><span>Python</span><span>Node.js</span><span>Express</span><span>React.js</span><span>JavaScript</span><span>TypeScript</span><span>PostgreSQL</span><span>Socket.IO</span><span>SQL</span><span>Git</span><span>HTML5</span><span>CSS3</span><span>Python</span></div></div>
 
   <section id="stack">
     <h2>My <span class="g">tech stack</span></h2>
     <p class="sub">One developer across the whole stack: data, API and interface.</p>
     <div class="bento">
-      <div class="bk bl s2 rv">
-  <div class="ico">&lt;/&gt;</div>
-  <h3>Frontend</h3>
-  <p>Responsive, component-based interfaces.</p>
-  <div class="chips">
-    <span>HTML5</span>
-    <span>CSS3</span>
-    <span>React.js</span>
-    <span>JavaScript</span>
-    <span>TypeScript</span>
-    <span>React Hooks</span>
-    <span>React Router</span>
-  </div>
-</div>
-
-<div class="bk bv s2 rv">
-  <div class="ico">{ }</div>
-  <h3>Backend</h3>
-  <p>Secure, well-structured REST APIs.</p>
-  <div class="chips">
-    <span>Node.js</span>
-    <span>Express.js</span>
-    <span>REST APIs</span>
-    <span>Python</span>
-    <span>bcrypt</span>
-    <span>Session Authentication</span>
-    <span>Brevo</span>
-  </div>
-</div>
-
-<div class="bk bc s2 rv">
-  <div class="ico">SQL</div>
-  <h3>Database</h3>
-  <p>Relational models and queries.</p>
-  <div class="chips">
-    <span>SQL</span>
-    <span>PostgreSQL</span>
-    <span>DBMS</span>
-    <span>Schema design</span>
-    <span>SQL Joins</span>
-  </div>
-</div>
-      <div class="bk bp s3 rv"><div class="ico">λ</div><h3>Computer science core</h3><p>The fundamentals behind clean, fast code. I practice daily on <a href="https://leetcode.com/u/Ponnarasu_vk/" target="_blank" rel="noopener" style="border-bottom:1px solid #ec4899">LeetCode</a>.</p><div class="chips"><span>OOP</span><span>Data structures</span><span>Algorithms</span><span>Problem solving</span></div></div>
-      <div class="bk bg s3 rv">
-  <div class="ico">git</div>
-  <h3>Tools and workflow</h3>
-  <p>Version control, development tools and deployment platforms.</p>
-  <div class="chips">
-    <span>Git</span>
-    <span>GitHub</span>
-    <span>VS Code</span>
-    <span>PyCharm</span>
-    <span>Cursor</span>
-    <span>Eclipse</span>
-    <span>Vercel</span>
-    <span>Render</span>
-    <span>Neon</span>
-  </div>
-</div>
+      <div class="bk bl s2 rv"><div class="ico">&lt;/&gt;</div><h3>Frontend</h3><div class="chips"><span>JavaScript</span><span>TypeScript</span><span>React.js</span><span>React Hooks</span><span>React Router</span><span>HTML5</span><span>CSS3</span><span>Fetch API</span><span>Vite</span></div></div>
+      <div class="bk bv s2 rv"><div class="ico">{ }</div><h3>Backend &amp; security</h3><div class="chips"><span>Node.js</span><span>Express.js</span><span>Python (basic)</span><span>REST APIs</span><span>CRUD</span><span>Middleware</span><span>Socket.IO</span><span>JWT</span><span>bcrypt</span><span>Sessions</span><span>Input validation</span><span>Password resets</span><span>Environment variables</span></div></div>
+      <div class="bk bc s2 rv"><div class="ico">SQL</div><h3>Databases</h3><div class="chips"><span>PostgreSQL</span><span>SQL</span><span>Schema design</span><span>Joins</span><span>Primary &amp; foreign keys</span><span>DBMS</span><span>Neon</span></div></div>
+      <div class="bk bp s2 rv"><div class="ico">λ</div><h3>Core skills</h3><div class="chips"><span>OOP</span><span>Data structures</span><span>Algorithms</span><span>Problem solving</span></div></div>
+      <div class="bk bg s2 rv"><div class="ico">git</div><h3>Testing &amp; tools</h3><div class="chips"><span>Integration testing</span><span>Debugging</span><span>Git</span><span>GitHub</span><span>npm</span><span>VS Code</span><span>PyCharm</span><span>Cursor</span><span>Eclipse</span></div></div>
+      <div class="bk bo s2 rv"><div class="ico">API</div><h3>Deployment &amp; integrations</h3><div class="chips"><span>Vercel</span><span>Render</span><span>Brevo email API</span><span>Gemini API</span></div></div>
+    </div>
   </section>
-
-
   <section id="projects">
-  <h2>Featured <span class="g">project</span></h2>
-  <p class="sub">
-    A full-stack application built using the PERN stack.
-  </p>
-
-  <div class="bento">
-    <article class="bk bv s6 rv">
-      <h3 class="big">CodeTrail</h3>
-
-      <p>Interactive DSA Roadmap &amp; Progress Tracking Platform</p>
-
-      <div class="flow">
-        <span>React.js</span>
-        <em>→</em>
-        <span>Node.js + Express.js</span>
-        <em>→</em>
-        <span>PostgreSQL</span>
-      </div>
-
-      <ul>
-        <li>
-          Interactive DSA roadmap featuring 250 problems across
-          18 topics with progress tracking, revision notes,
-          search and filtering.
-        </li>
-        <li>
-          Personalized dashboards with XP, badges, streaks
-          and leaderboards to encourage consistent learning.
-        </li>
-        <li>
-          RESTful APIs supporting CRUD operations for users,
-          problems, progress and profiles.
-        </li>
-        <li>
-          Secure session-based authentication, bcrypt password
-          hashing and email-based password recovery using Brevo.
-        </li>
-        <li>
-          PostgreSQL database with 15 relational tables,
-          SQL joins and parameterized queries.
-        </li>
-        <li>
-          Verified through 58 automated tests and 20 manual
-          production checks.
-        </li>
-        <li>
-          Deployed using Vercel, Render and Neon PostgreSQL.
-        </li>
-      </ul>
-
-      <div class="chips">
-        <span>React.js</span>
-        <span>Node.js</span>
-        <span>Express.js</span>
-        <span>PostgreSQL</span>
-        <span>JavaScript</span>
-        <span>SQL</span>
-        <span>CSS</span>
-        <span>REST APIs</span>
-        <span>bcrypt</span>
-        <span>Git</span>
-        <span>GitHub</span>
-      </div>
-
-      <a class="btn"
-         href="https://codetrail-two.vercel.app/"
-         target="_blank"
-         rel="noopener"
-         style="margin-top:1.2rem">
-        View project ↗
-      </a>
-    </article>
-  </div>
-</section>
-
+    <h2>Featured <span class="g">projects</span></h2>
+    <div class="work">
+      <article class="bk bl rv">
+        <h3>CodeTrail</h3>
+        <p>Practice 250 DSA problems across 18 topics. Track progress on a dashboard, filter problems by status and save notes for revision.</p>
+        <div class="chips"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>PostgreSQL</span><span>REST APIs</span></div>
+        <a href="https://codetrail-two.vercel.app/" target="_blank" rel="noopener" aria-label="View CodeTrail">View project ↗</a>
+      </article>
+      <article class="bk bc rv">
+        <h3>ResumeLens AI</h3>
+        <p>Compare a résumé with a job description, see which skills match and track applications. Six criteria determine a readiness score out of 100.</p>
+        <div class="chips"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>PostgreSQL</span><span>JavaScript</span></div>
+        <a href="https://resumelens-ai-delta.vercel.app/login" target="_blank" rel="noopener" aria-label="View ResumeLens AI">View project ↗</a>
+      </article>
+      <article class="bk bg rv">
+        <h3>FlowMind AI</h3>
+        <p>Plan projects with shared tasks, a team calendar and real-time chat. Review study plans drafted by Gemini before saving tasks.</p>
+        <div class="chips"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>PostgreSQL</span><span>Socket.IO</span><span>Gemini API</span></div>
+        <a href="https://flowmind-ai-pzd5.onrender.com/login" target="_blank" rel="noopener" aria-label="View FlowMind AI">View project ↗</a>
+      </article>
+    </div>
+  </section>
   <section id="journey">
     <h2>Education and <span class="g">leadership</span></h2>
     <p class="sub">Formal training and the roles I take on.</p>
