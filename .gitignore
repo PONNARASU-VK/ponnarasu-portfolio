@@ -1,7 +1,43 @@
+# Environment variables and credentials
 .env
 .env.*
 !.env.example
+
+# Dependencies
 node_modules/
+
+# Build files
+dist/
+build/
+.next/
+
+# Hosting configuration
 .netlify/
-.DS_Store
+.vercel/
+
+# Logs
 *.log
+logs/
+npm-debug.log*
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Cache and temporary files
+.cache/
+.vite/
+*.tmp
+
+# Testing reports
+coverage/
+test-results/
+playwright-report/
+playwright/.auth/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
